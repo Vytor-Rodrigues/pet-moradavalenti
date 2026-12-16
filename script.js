@@ -24,31 +24,31 @@ const AREAS = { estetica: 'Estética', gatos: 'Gatos', loja: 'Loja', telebusca: 
 const SERVICOS = [
   { id: 'banho-tosa', nome: 'Banho e tosa', area: 'estetica', destaque: true,
     desc: 'Banho caprichado e tosa das mais variadas raças, com técnicas e acabamentos exclusivos.',
-    img: 'photo-1647002380358-fc70ed2f04e0', alt: 'Cachorro sentado numa banheira ao lado de uma toalha azul' },
+    img: 'https://images.pexels.com/photos/6816866/pexels-photo-6816866.jpeg', alt: 'Tosa em um yorkshire numa mesa de estética' },
   { id: 'telebusca', nome: 'Telebusca', area: 'telebusca', destaque: true,
     desc: 'Buscamos e levamos seu pet em automóvel com ar-condicionado, com agilidade e segurança.',
-    img: 'photo-1654895716780-b4664497420d', alt: 'Pessoa segurando um cachorro no colo' },
+    img: 'https://images.pexels.com/photos/25372314/pexels-photo-25372314.jpeg', alt: 'Cachorro olhando pela janela do carro' },
   { id: 'loja', nome: 'Rações e medicamentos', area: 'loja', destaque: true,
     desc: 'Linha completa de rações e medicamentos das melhores marcas, na loja ou pelo iFood.',
-    img: 'photo-1588943211346-0908a1fb0b01', alt: 'Cachorro de pelo dourado deitado na grama, sorrindo' },
+    img: 'https://images.pexels.com/photos/2409503/pexels-photo-2409503.jpeg', alt: 'Golden retriever sentado ao ar livre' },
   { id: 'hidratacao', nome: 'Hidratação de pelos', area: 'estetica',
     desc: 'Hidratação para deixar o pelo macio, brilhante e saudável.',
-    img: 'photo-1611173622933-91942d394b04', alt: 'Lulu da pomerânia enrolado numa toalha rosa' },
+    img: 'https://images.pexels.com/photos/6816860/pexels-photo-6816860.jpeg', alt: 'Cachorrinho de pelo longo sendo escovado' },
   { id: 'primeiro-banho', nome: 'Primeiro banho', area: 'estetica',
     desc: 'Cuidado especial no primeiro banho do filhote, sem estresse.',
-    img: 'photo-1654895716780-b4664497420d', alt: 'Pessoa segurando um cachorro no colo' },
+    img: 'https://images.pexels.com/photos/6493446/pexels-photo-6493446.jpeg', alt: 'Filhote dourado segurado nas mãos' },
   { id: 'unhas', nome: 'Unhas e ouvidos', area: 'estetica',
     desc: 'Corte de unhas, limpeza de ouvidos e cuidados de higiene.',
-    img: 'photo-1611173622933-91942d394b04', alt: 'Lulu da pomerânia enrolado numa toalha rosa' },
+    img: 'https://images.pexels.com/photos/12612095/pexels-photo-12612095.jpeg', alt: 'Corte de unhas de um pet' },
   { id: 'gatos', nome: 'Estética felina', area: 'gatos',
     desc: 'Serviços exclusivos para gatos, com manejo calmo e cuidadoso.',
-    img: 'photo-1637069810813-3aea5273dc7e', alt: 'Gato laranja e branco deitado' },
+    img: 'https://images.pexels.com/photos/7516099/pexels-photo-7516099.jpeg', alt: 'Gato de pelo longo sendo escovado' },
   { id: 'acessorios', nome: 'Acessórios', area: 'loja',
     desc: 'Brinquedos, caminhas, coleiras e tudo para o conforto do seu pet.',
-    img: 'photo-1588943211346-0908a1fb0b01', alt: 'Cachorro de pelo dourado deitado na grama, sorrindo' },
+    img: 'https://images.pexels.com/photos/130764/pexels-photo-130764.jpeg', alt: 'Filhote branco brincando com uma bolinha' },
   { id: 'ifood', nome: 'Pedido pelo iFood', area: 'loja',
     desc: 'Peça rações e produtos pelo iFood e receba em casa.',
-    img: 'photo-1647002380358-fc70ed2f04e0', alt: 'Cachorro sentado numa banheira ao lado de uma toalha azul' },
+    img: 'https://images.pexels.com/photos/8434727/pexels-photo-8434727.jpeg', alt: 'Cachorro comendo ração no potinho' },
 ];
 
 const temWhats = Boolean(LOJA.whatsapp);
@@ -59,7 +59,7 @@ const alvoLink = temWhats ? ' target="_blank" rel="noopener"' : '';
 const acaoAgendar = temWhats ? 'Agendar no WhatsApp' : LOJA.telefone ? 'Ligar e agendar' : 'Agendar na clínica';
 
 /* ---------- Cards ---------- */
-const urlFoto = (s, w) => `https://images.unsplash.com/${s.img}?w=${w}&q=80&auto=format&fit=crop`;
+const urlFoto = (s, w) => `${s.img}?auto=compress&cs=tinysrgb&w=${w}`;
 const msgServico = (s) => `Olá! Gostaria de agendar ${s.nome.toLowerCase()} na Morada Valenti.`;
 
 function cardDestaque(s) {

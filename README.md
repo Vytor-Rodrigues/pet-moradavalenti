@@ -8,4 +8,4 @@ Usa o **modelo para clínicas veterinárias e pet shops** (o mesmo da Toca dos B
 - `script.js`: dados da loja (`LOJA`: WhatsApp, endereço do mapa, horário) e a lista de `SERVICOS`.
 - `assets/`: logo (também usada como ícone da aba).
 
-As fotos de pets são do Unsplash.
+As fotos de pets são do Pexels (uso livre).
